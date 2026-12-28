@@ -414,14 +414,94 @@
         <p class="when"><span class="live" data-live></span>Wed · 7:30pm</p>
       </article>
 
+      <article class="show" data-date="2026-12-29">
+        <div class="date"><span class="m">Dec</span><span class="d">29</span><span class="y">2026</span></div>
+        <div>
+          <h3>The Perfect Pull-Up </h3>
+          <p><b>Andrew's Restaurant, 6407 Suitland Rd</b> — Suitland, MD</p>
+        </div>
+        <p class="when"><span class="live" data-live></span>Tue · 7–11pm · No cover</p>
+      </article>
 
       <article class="show" data-date="2027-01-12">
         <div class="date"><span class="m">Jan</span><span class="d">12</span><span class="y">2027</span></div>
         <div>
-          <h3>Love &amp; Hip Hop 410</h3>
+          <h3>Love &amp; Hip Hop 410 <span style="background:#000;color:#c9a227;padding:2px 8px;border-radius:999px;font-size:.65em;letter-spacing:.08em">TBD</span></h3>
           <p><b>Baltimore, MD</b></p>
         </div>
         <p class="when"><span class="live" data-live></span>Tue</p>
+      </article>
+
+      <article class="show" data-date="2027-01-15">
+        <div class="date"><span class="m">Jan</span><span class="d">15</span><span class="y">2027</span></div>
+        <div>
+          <h3>NVYGRN Open Mic <span style="background:#000;color:#c9a227;padding:2px 8px;border-radius:999px;font-size:.65em;letter-spacing:.08em">TBD</span></h3>
+          <p><b>Philadelphia, PA</b></p>
+        </div>
+        <p class="when"><span class="live" data-live></span>Fri</p>
+      </article>
+
+      <article class="show" data-date="2027-01-16">
+        <div class="date"><span class="m">Jan</span><span class="d">16</span><span class="y">2027</span></div>
+        <div>
+          <h3>Comedy Go-Go Jam <span style="background:#000;color:#c9a227;padding:2px 8px;border-radius:999px;font-size:.65em;letter-spacing:.08em">TBD</span></h3>
+          <p><b>THRōW Social DC, 1401 Okie St NE</b> — Washington, DC</p>
+        </div>
+        <p class="when"><span class="live" data-live></span>Sat · 3–9pm</p>
+      </article>
+
+      <article class="show" data-date="2027-01-20">
+        <div class="date"><span class="m">Jan</span><span class="d">20</span><span class="y">2027</span></div>
+        <div>
+          <h3>Wine &amp; Words Wednesdays <span style="background:#000;color:#c9a227;padding:2px 8px;border-radius:999px;font-size:.65em;letter-spacing:.08em">TBD</span></h3>
+          <p><b>Charlotte, NC</b></p>
+        </div>
+        <p class="when"><span class="live" data-live></span>Wed</p>
+      </article>
+
+      <article class="show" data-date="2027-01-26">
+        <div class="date"><span class="m">Jan</span><span class="d">26</span><span class="y">2027</span></div>
+        <div>
+          <h3>Busboys and Poets 14th &amp; V </h3>
+          <p><b>Washington, DC</b></p>
+        </div>
+        <p class="when"><span class="live" data-live></span>Tue · Open mic</p>
+      </article>
+
+      <article class="show" data-date="2027-04-17">
+        <div class="date"><span class="m">Apr</span><span class="d">17</span><span class="y">2027</span></div>
+        <div>
+          <h3>15-Minute Set <span style="background:#000;color:#c9a227;padding:2px 8px;border-radius:999px;font-size:.65em;letter-spacing:.08em">TBD</span></h3>
+          <p><b>Venue TBD</b></p>
+        </div>
+        <p class="when"><span class="live" data-live></span>Sat</p>
+      </article>
+
+      <article class="show" data-date="2027-04-24">
+        <div class="date"><span class="m">Apr</span><span class="d">24–25</span><span class="y">2027</span></div>
+        <div>
+          <h3>A Taste of the DMV — MoCo Takeover <span style="background:#000;color:#c9a227;padding:2px 8px;border-radius:999px;font-size:.65em;letter-spacing:.08em">TBD</span></h3>
+          <p><b>Westfield Wheaton</b> — Wheaton, MD</p>
+        </div>
+        <p class="when"><span class="live" data-live></span>Sat–Sun</p>
+      </article>
+
+      <article class="show" data-date="2027-05-15">
+        <div class="date"><span class="m">May</span><span class="d">2027</span><span class="y">2027</span></div>
+        <div>
+          <h3>A Taste of Baltimore <span style="background:#000;color:#c9a227;padding:2px 8px;border-radius:999px;font-size:.65em;letter-spacing:.08em">TBD</span></h3>
+          <p><b>Patterson Park</b> — Baltimore, MD</p>
+        </div>
+        <p class="when"><span class="live" data-live></span>May 2027 · exact weekend TBD</p>
+      </article>
+
+      <article class="show" data-date="2027-09-17">
+        <div class="date"><span class="m">Sep</span><span class="d">17–19</span><span class="y">2027</span></div>
+        <div>
+          <h3>A Taste of the DMV — Return to DC <span style="background:#000;color:#c9a227;padding:2px 8px;border-radius:999px;font-size:.65em;letter-spacing:.08em">TBD</span></h3>
+          <p><b>Washington, DC</b></p>
+        </div>
+        <p class="when"><span class="live" data-live></span>Fri–Sun</p>
       </article>
 
       <div class="bit-panel">
@@ -479,6 +559,7 @@
   var now=new Date(), today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
   var shows=[].slice.call(document.querySelectorAll('.show'));
   var labels={
+    '2026-12-29':'<b>Next: Tue Dec 29</b> — The Perfect Pull-Up, Andrew's Restaurant, Suitland MD, 7–11pm, no cover. <a href="shows.html">All dates</a>',
     '2026-12-16':'<b>Mic Check</b> — Wednesday, December 16, 7:30pm at The Pocket at 7DrumCity, Washington DC. <a href="shows.html">All dates</a>'
   };
   var next=null;
